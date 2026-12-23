@@ -1,0 +1,10 @@
+.DS_Store
+out/
+*.glb
+*.fbx
+*.obj
+*.stl
+*.3mf
+*.usdz
+meta.json
+.env
